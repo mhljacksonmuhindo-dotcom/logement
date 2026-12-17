@@ -59,7 +59,7 @@ export default function CreateListing() {
         </label>
       </div>
       <div className="row">
-        <label>Commune
+        <label>Commune ou quartier
           <input required value={f.commune} onChange={set("commune")} placeholder="mususa" />
           </label>
         <label>Repère

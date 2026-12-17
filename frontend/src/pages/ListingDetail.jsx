@@ -68,13 +68,16 @@ export default function ListingDetail() {
           <p className="desc">{l.description || "Pas de description."}</p>
         </div>
         <aside className="contact">
-          <p><strong>{l.landlord.name}</strong> {l.landlord.verified && <span className="tag ok">Vérifié</span>}</p>
+          <p>
+            <strong>{l.landlord.name}</strong> {l.landlord.verified && 
+            <span className="tag ok">Vérifié</span>}
+            </p>
           <a className="btn" href={`tel:${l.landlord.phone}`}>Appeler</a>
           <a className="btn alt" target="_blank" rel="noreferrer"
-             href={whatsappLink(l.landlord.phone, `Bonjour, je suis intéressé par « ${l.title} » vu sur Kots.`)}>
+             href={whatsappLink(l.landlord.phone, `Bonjour, je suis intéressé par « ${l.title} » vu sur MHLKots.`)}>
             WhatsApp
           </a>
-          <button className="btn ghost" onClick={favorite}>{l.is_favorite ? "♥ Dans mes favoris" : "♡ Ajouter aux favoris"}</button>
+          <button className="btn ghost" onClick={favorite}>{l.is_favorite ? "Dans mes favoris" : " Ajouter aux favoris"}</button>
           <button className="link" onClick={report}>Signaler cette annonce</button>
           {msg && <p className="muted">{msg}</p>}
         </aside>

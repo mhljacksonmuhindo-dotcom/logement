@@ -49,7 +49,7 @@ export default function Home() {
     <>
       <section className="hero">
         <h1>Trouve ton kot près du campus</h1>
-        <p>Des chambres et studios à Kinshasa, avec le prix, le quartier et la distance à ton université.</p>
+        <p>Des chambres et studios(secretariat) à lukanga ou allieurs, avec le prix, le quartier et la distance à ton université.</p>
       </section>
 
       <section className="filters">
@@ -63,7 +63,7 @@ export default function Home() {
           <input type="number" min="0" step="0.5" disabled={!filters.university_id}
                  value={filters.max_distance_km} onChange={set("max_distance_km")} />
         </label>
-        <label>Commune
+        <label>Commune ou quartier
           <select value={filters.commune} onChange={set("commune")}>
             <option value="">Toutes</option>
             {communes.map((c) => <option key={c}>{c}</option>)}
@@ -96,7 +96,7 @@ export default function Home() {
       {loading ? <p className="muted">Chargement…</p> : (
         <>
           <p className="muted">{items.length} annonce{items.length > 1 ? "s" : ""}</p>
-          {items.length === 0 && <p>Aucun kot ne correspond. Élargis la distance ou le budget.</p>}
+          {items.length === 0 && <p>Aucun logement ne correspond. Élargis la distance ou le budget.</p>}
           <div className="grid">
             {items.map((l) => <ListingCard key={l.id} l={l} onFavorite={toggleFav} />)}
           </div>

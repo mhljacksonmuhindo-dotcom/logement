@@ -21,7 +21,7 @@ export default function App() {
   return (
     <>
       <header className="topbar">
-        <Link to="/" className="brand">Kots</Link>
+        <Link to="/" className="brand">MHLKots</Link>
         <nav>
           <NavLink to="/">Annonces</NavLink>
           {user && <NavLink to="/favoris">Favoris</NavLink>}
